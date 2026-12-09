@@ -16,21 +16,6 @@
 
 ---
 
-### 👨‍💻 Sobre mim
-
-```js
-const icaro = {
-  nome: "Ícaro Lucas",
-  papel: ["Full Stack Developer", "Game Developer", "3D Modeler"],
-  stackFavorita: ["React.js", "Next.js", "Node.js", "NestJS", "Spring Boot"],
-  jogos: { linguagem: "Luau", modelagem: "Blender" },
-  mentalidade: "Sempre aprendendo, sempre evoluindo 🚀",
-  disponivelParaNovosProjetos: true,
-};
-```
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
