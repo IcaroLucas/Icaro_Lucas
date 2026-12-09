@@ -1,4 +1,4 @@
-# Olá, eu sou [Icaro] 👋
+# Olá, meu nome é Icaro 👋
 
 Desenvolvedor Fullstack, meu sonho é ter minha própria empresa e ver meus projetos saindo bem.
 
