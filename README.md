@@ -16,6 +16,11 @@ Desenvolvedor Fullstack, meu sonho é ter minha própria empresa e ver meus proj
 </p>
 
 ## Contato
-
-[LinkedIn](https://www.linkedin.com/inicaro-lucas-362575307) · [E-mail](mailto:icarolucas055@gmail.com)<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Ícaro%20Lucas&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Game%20Dev%20%7C%203D&descAlignY=58&descSize=20" alt="Header" />
+<p>
+  <a href="https://www.linkedin.com/in/icaro-lucas-362575307/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:icarolucas055@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
 
